@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>MyUPES Login</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.box {
+width: 320px;
+padding: 25px;
+border-radius: 10px;
+background: linear-gradient(135deg, #00bcd4, #3f51b5);
+color: white;
+text-align: center;
+}
+
+input {
+width: 100%;
+padding: 10px;
+margin: 10px 0;
+border: none;
+border-radius: 5px;
+}
+
+button {
+width: 100%;
+padding: 10px;
+margin-top: 10px;
+border: none;
+border-radius: 5px;
+font-weight: bold;
+cursor: pointer;
+}
+
+.login {
+background: #1976d2;
+color: white;
+}
+
+.brave {
+background: #ff6d00;
+color: white;
+} </style>
+
+</head>
+
+<body>
+
+<div class="box">
+    <h2>MyUPES Login</h2>
+
+```
+<input type="text" placeholder="User Name">
+<input type="password" placeholder="Password">
+
+<button class="login" onclick="openLMS()">LOGIN</button>
+
+<button class="brave" onclick="openBrave()">Open in Brave 🚀</button>
+```
+
+</div>
+
+<script>
+const LMS = "https://myupes-beta.upes.ac.in/oneportal/app/auth/login"; // change this
+
+function openLMS() {
+    window.location.href = LMS;
+}
+
+function openBrave() {
+    window.location.href = "brave://open-url?url=" + LMS;
+}
+</script>
+
+</body>
+</html>
